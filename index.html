@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10131b">
+<title>QissVanta × Cafe NilMahal | Subscribe & Sip</title>
+<style>
+:root{--gold:#e8bd62;--gold2:#ffdf91;--ink:#10131b;--cream:#fff8e9;--muted:#c9c3b6;--green:#16864b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#30303a 0,#10131b 48%,#090b10 100%);color:var(--cream);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+.wrap{max-width:520px;margin:auto;padding:22px 16px 36px}
+.panel{border:1px solid rgba(232,189,98,.7);border-radius:24px;padding:22px 18px;background:linear-gradient(155deg,rgba(255,255,255,.08),rgba(255,255,255,.025));box-shadow:0 18px 60px #0008}
+.brand{text-align:center}.brand img{max-width:290px;width:90%;height:auto;object-fit:contain;border-radius:8px}
+.cross{color:var(--gold);font-size:14px;letter-spacing:3px;font-weight:bold;margin:15px 0}
+h1{font-family:Georgia,serif;font-size:clamp(30px,8vw,43px);line-height:1.05;color:var(--gold2);margin:12px 0 8px;text-align:center}
+.sub{text-align:center;color:var(--muted);line-height:1.5;margin:0 auto 18px;max-width:390px}
+.offer{margin:18px 0;padding:17px 12px;border-radius:17px;text-align:center;background:linear-gradient(110deg,#8d5419,#e5b74e,#8d5419);color:#17120a}
+.offer .big{font-size:clamp(37px,10vw,54px);font-weight:900;line-height:1}.offer .small{font-weight:800;letter-spacing:1px;margin-top:5px}
+.price{display:flex;justify-content:center;align-items:center;gap:12px;margin:12px 0 20px;font-size:18px}.old{text-decoration:line-through;color:#c9c3b6}.new{font-weight:900;color:#8fe0aa;font-size:27px}
+.steps{display:grid;gap:12px;margin:20px 0}.step{background:#ffffff0c;border:1px solid #ffffff1c;border-radius:15px;padding:15px}
+.step h2{font-size:17px;margin:0 0 7px;color:var(--gold2)}.step p{font-size:13px;color:var(--muted);line-height:1.45;margin:0 0 12px}
+.btn{display:block;text-align:center;text-decoration:none;border:0;border-radius:12px;padding:14px 12px;font-size:16px;font-weight:800;width:100%;cursor:pointer}
+.youtube{background:#e62117;color:white}.pay{background:#16864b;color:white}.pay:disabled{opacity:.42;cursor:not-allowed}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.4;color:#eee;margin:12px 0}.check input{width:19px;height:19px;accent-color:#e8bd62;flex:none}
+.shop{width:100%;max-height:230px;object-fit:cover;border-radius:15px;margin:18px 0 5px;border:1px solid #ffffff30}
+.note{font-size:11px;color:#aaa;text-align:center;line-height:1.5;margin-top:16px}
+.footer{text-align:center;color:var(--gold);font-size:12px;letter-spacing:1.5px;margin-top:17px}
+</style>
+</head>
+<body>
+<main class="wrap"><section class="panel">
+  <div class="brand">
+    <div style="font-family:Georgia,serif;font-size:40px;font-weight:bold;color:#f1c96e;letter-spacing:-1px">QissVanta</div>
+    <div class="cross">IN COLLABORATION WITH</div>
+    <img src="assets/cafe-nilmahal-main-logo.jpg" alt="Cafe NilMahal cup logo" style="max-width:320px">
+  </div>
+  <h1>SUBSCRIBE &amp; SIP!</h1>
+  <p class="sub">Enjoy a cup of Premium Chai while supporting stories, history, legends and places on QissVanta.</p>
+  <div class="offer"><div class="big">₹10 OFF</div><div class="small">ON YOUR PREMIUM CHAI</div></div>
+  <div class="price"><span class="old">₹30</span><span>→</span><span class="new">₹20 ONLY</span></div>
+
+  <div class="steps">
+    <div class="step">
+      <h2>1. Subscribe to QissVanta</h2>
+      <p>Scan the single campaign QR to open this page. Tap below, subscribe on YouTube, then return here.</p>
+      <a class="btn youtube" href="https://youtube.com/@qissvanta-q9y?sub_confirmation=1" target="_blank" rel="noopener">▶ SUBSCRIBE ON YOUTUBE</a>
+      <label class="check"><input id="subscribed" type="checkbox"><span>I have subscribed to QissVanta.</span></label>
+    </div>
+    <div class="step">
+      <h2>2. Pay ₹20 for your chai</h2>
+      <p>After subscribing, tap Pay ₹20. Your UPI app opens with the amount filled in. Complete payment and show the success screen at the counter. No second QR scan is needed.</p>
+      <a id="pay" class="btn pay" href="upi://pay?pa=Q353036230@ybl&amp;pn=Cafe%20NilMahal&amp;am=20.00&amp;cu=INR&amp;tn=QissVanta%20tea%20discount" aria-disabled="true">PAY ₹20 VIA UPI</a>
+    </div>
+  </div>
+  <img class="shop" src="assets/cafe-nilmahal-shop.jpg" alt="Cafe NilMahal shopfront">
+  <p class="note">Offer: one ₹10 discount on one regular ₹30 tea per customer, subject to confirmation by Cafe NilMahal. Please show your YouTube subscription and successful payment to the shop staff. The single printed campaign QR must point to this published page. Subscription status is not automatically verified by YouTube; staff may check it manually. Payment is completed only inside your UPI app.</p>
+  
+  <div style="margin-top:18px;text-align:center">
+    <img src="assets/cafe-nilmahal-bottom-logo.jpg" alt="Cafe NilMahal Premium Chai" style="width:100%;max-width:420px;height:auto;border-radius:8px">
+  </div>
+  <div class="footer">QISSVANTA × CAFE NILMAHAL · SUBSCRIBE &amp; SIP</div>
+</section></main>
+<script>
+const tick=document.getElementById('subscribed'), pay=document.getElementById('pay');
+tick.addEventListener('change',()=>{pay.style.opacity=tick.checked?'1':'.42';pay.setAttribute('aria-disabled',String(!tick.checked));});
+pay.addEventListener('click',e=>{if(!tick.checked){e.preventDefault();alert('Please subscribe to QissVanta first, then tick the confirmation box.');}});
+</script>
+</body></html>
